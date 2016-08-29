@@ -9,3 +9,4 @@ Genesis is a Space shooter project. The target, is to make a 2d game in Monogame
 - Inventory system with randomized item effects,
 - Hiring your own crew (Spaceships following you), which would help you in space conquering,
 - Crafting system.
+
