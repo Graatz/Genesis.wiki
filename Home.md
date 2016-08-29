@@ -1,4 +1,4 @@
-# Project - Genesis
+# Space shooter project - Genesis
 
 Genesis is a Space shooter project. The target, is to make a 2d game in Monogame framework. The thing I want to point out is that im not very experienced in game development, though i've made a couple of simple games so far. 
 
